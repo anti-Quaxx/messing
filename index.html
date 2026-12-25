@@ -2,7 +2,7 @@
 <html>
 <head>
     <title>vibe square</title>
-    <link rel="icon" type="images/png" href="images/bertie2">
+    <link rel="icon" type="images/png" href="images/bertie2.jpeg">
 
     <style>
 
@@ -23,12 +23,19 @@
 
         /*Defines how each face will be proportioned*/
 
+        .face {
+            position:absolute;
+            width:200px;
+            height:200px;
+            border:2px solid black;
+        }
+
         .face img {
         position:absolute;
         width:100%;
         height:100%;
         object-fit:cover;
-        border:2px solid black;
+        display:block;
         }
 
         .front {transform:rotateY(0deg)translateZ(100px);}
